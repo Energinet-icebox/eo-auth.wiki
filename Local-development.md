@@ -11,22 +11,22 @@ You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-u
 
 # Database
 1. Start PostgreSQL on localhost:5432, for example:
-    ```bash
+    ```powershell
     docker run --name some-postgres -e POSTGRES_PASSWORD=1234 -d -p 5432:5432 postgres:13.4
     ```
 
     **Note** If on Windows, start from WSL2 Ubuntu.
 1. Create `auth` database
-    ```bash
+    ```sql
     CREATE DATABASE "auth";
     ```
 1. Run migrations from `src/migrations`
-    ```bash
+    ```powershell
     python -m pipenv run alembic upgrade head
     ```
 
 # Service
 1. Start `auth_api` service from `src`
-    ```bash
+    ```powershell
     python -m pipenv run python -m auth_api
     ```
