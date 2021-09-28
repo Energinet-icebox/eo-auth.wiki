@@ -6,6 +6,12 @@
 ## Windows
 - Ubuntu on WSL2
 
+# pipenv
+If `pipenv` is not available from the global path, instead use:
+```powershell
+python -m pipenv <command>
+```
+
 # Platform
 You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-utils in a sibling folder.
 
@@ -22,11 +28,11 @@ You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-u
     ```
 1. Run migrations from `src/migrations`
     ```powershell
-    python -m pipenv run alembic upgrade head
+    pipenv run alembic upgrade head
     ```
 
 # Service
 1. Start `auth_api` service from `src`
     ```powershell
-    python -m pipenv run python -m auth_api
+    pipenv run python -m auth_api
     ```
