@@ -1,0 +1,32 @@
+# Requirements
+- Python 3.8
+- `pipenv`
+- Docker
+
+## Windows
+- Ubuntu on WSL2
+
+# Platform
+You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-utils in a sibling folder.
+
+# Database
+1. Start PostgreSQL on localhost:5432, for example:
+    ```bash
+    docker run --name some-postgres -e POSTGRES_PASSWORD=1234 -d -p 5432:5432 postgres:13.4
+    ```
+
+    **Note** If on Windows, start from WSL2 Ubuntu.
+1. Create `auth` database
+    ```bash
+    CREATE DATABASE "auth";
+    ```
+1. Run migrations from `src/migrations`
+    ```bash
+    python -m pipenv run alembic upgrade head
+    ```
+
+# Service
+1. Start `auth_api` service from `src`
+    ```bash
+    python -m pipenv run python -m auth_api
+    ```
