@@ -12,6 +12,9 @@ If `pipenv` is not available from the global path, instead use:
 python -m pipenv <command>
 ```
 
+# Platform
+You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-utils in a sibling folder.
+
 # Database
 1. Start PostgreSQL on localhost:5432, for example:
     ```powershell
