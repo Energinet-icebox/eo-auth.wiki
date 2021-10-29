@@ -22,6 +22,10 @@ You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-u
     ```
 
     **Note** If on Windows, start from WSL2 Ubuntu.
+1. Delete `auth` database
+    ```sql
+    DROP DATABASE "auth";
+    ```
 1. Create `auth` database
     ```sql
     CREATE DATABASE "auth";
