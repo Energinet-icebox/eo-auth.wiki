@@ -35,6 +35,19 @@ You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-u
     pipenv run alembic upgrade head
     ```
 
+# Environment variables
+For local development, create a `.env` file in the root folder with content similar to the following:
+```
+SERVICE_URL=http://127.0.0.1:9096
+INTERNAL_TOKEN_SECRET=12345
+SSN_ENCRYPTION_KEY=12345
+SQL_URI=postgresql://postgres:1234@localhost:5432/auth
+TOKEN_COOKIE_DOMAIN=127.0.0.1
+OIDC_CLIENT_ID=<UUID>
+OIDC_CLIENT_SECRET=<Base64-encoded string>
+OIDC_AUTHORITY_URL=https://pp.netseidbroker.dk/op
+```
+
 # Service
 1. Start `auth_api` service from `src`
     ```powershell
