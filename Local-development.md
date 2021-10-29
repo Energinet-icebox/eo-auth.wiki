@@ -16,7 +16,7 @@ python -m pipenv <command>
 You might need to clone https://github.com/Energy-Track-and-Trace/ett-platform-utils in a sibling folder.
 
 # Database
-1. Start PostgreSQL on localhost:5432, for example:
+1. Start PostgreSQL on `localhost:5432`, for example:
     ```powershell
     docker run --name some-postgres -e POSTGRES_PASSWORD=1234 -d -p 5432:5432 postgres:13.4
     ```
