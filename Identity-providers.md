@@ -9,3 +9,8 @@ Use the [Create New Test Identity](https://pp.mitid.dk/test-tool/frontend/#/crea
 
 ## App simulator
 When logged into [MitID Test Tool -> Identity details](https://pp.mitid.dk/test-tool/frontend/#/view-identity) using a test identity, click *Open simulator* to open a pop-up window which is used to authenticate login requests from Energy Track and Trace.
+
+## Theme and layout
+1. Go to https://pp.netseidbroker.dk/admin#/home.
+1. Select *MitID Demo*.
+1. Log in using test admin credentials.
