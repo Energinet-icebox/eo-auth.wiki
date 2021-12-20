@@ -12,5 +12,8 @@ When logged into [MitID Test Tool -> Identity details](https://pp.mitid.dk/test-
 
 ## Theme and layout
 1. Go to https://pp.netseidbroker.dk/admin#/home.
-1. Select *MitID Demo*.
+1. Click *Log på*.
+1. Click *MitID DEMO*.
 1. Log in using test admin credentials.
+1. Select *Themes* in the primary navigation.
+1. Click the relevant theme.
